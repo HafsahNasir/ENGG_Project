@@ -58,8 +58,6 @@ Column names are the ones used in the workbooks. Every file also has a `scenario
 ## Limits
 
 - All values are modelled national averages, not observations or forecasts.
-- Fish, animal fat and "other" have 0 g of feasible food in the model, but it still assigns them nutrients from the target diet.
-- We corrected one formula column for historical fat in the FOOD sheet. It affects no result in the report.
 
 ## Sources and AI use
 
